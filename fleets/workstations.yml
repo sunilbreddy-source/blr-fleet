@@ -70,10 +70,13 @@ controls:
      - path: ../platforms/macos/configuration-profiles/disable-bluetooth-file-sharing.mobileconfig
        labels_include_all:
         - Department - Engineering
+     - path: ../platforms/ios/configuration-profiles/passcode-settings.json
 
   windows_settings:
     configuration_profiles:
       - paths: ../platforms/windows/configuration-profiles/*.xml
+
+  
 
   ###########################################################
   # Managed disk encryption
