@@ -15,10 +15,10 @@ org_settings:
   fleet_desktop:
     transparency_url: https://cricinfo.com
   webhook_settings: 
-  activities_webhook:
-    enable_activities_webhook: true
-    destination_url: https://webhook.site/3b61239d-cc3d-441d-a817-14e47cc6801d
-  org_info: 
+    activities_webhook:
+      enable_activities_webhook: true
+      destination_url: https://webhook.site/3b61239d-cc3d-441d-a817-14e47cc6801d
+  org_info:
     ###########################################################
     # The name of your organization is displayed to end users
     # during the setup experience for new hardware, and to admins
