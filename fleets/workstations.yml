@@ -201,8 +201,8 @@ software:
 
 settings: 
   webhook_settings:
-    failing_policies_webhook: true
-     enable_policies_webhook: true
+    failing_policies_webhook:
+     enable_failing_policies_webhook: true
      destination_url: https://webhook.site/3b61239d-cc3d-441d-a817-14e47cc6801d
      host_batch_size: 0
 
